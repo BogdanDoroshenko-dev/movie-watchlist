@@ -8,6 +8,6 @@ return(
     <Link to={'/watchlist'}>Watchlist</Link>
 </nav>
 
-)
+    )
 }
 export default Navbar

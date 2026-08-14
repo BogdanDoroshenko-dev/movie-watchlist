@@ -47,7 +47,7 @@ const Search =()=>{
                  <h3>{film.Title}</h3> 
                  <h4>{film.Year}</h4>
                  
-                 {isInWatchlist?<button onClick={()=>removeFromWatchlist({...film,watched:false})}>Remove from Watchlist</button>:
+                 {isInWatchlist?<button onClick={()=>removeFromWatchlist(film)}>Remove from Watchlist</button>:
                  <button onClick={()=>addToWatchlist({...film,watched:false})}>Add to Watchlist</button>}
                  
                 </div>

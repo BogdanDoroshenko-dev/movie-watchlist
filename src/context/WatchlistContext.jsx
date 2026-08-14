@@ -11,13 +11,13 @@ const [watchlist, setWatchlist]=useState([])
     }
     const removeFromWatchlist=(film)=>{
         setWatchlist(prev=>{
-            return (prev.filter(movie=>movie.id!==film.id))
+            return (prev.filter(movie=>movie.imdbID!==film.imdbID))
         })
     }
 
     const toggleWatched=(film)=>{
         
-        setWatchlist(prev=>prev.map(movie=>movie.id===film.id?{...movie,watched:!movie.watched}:movie))
+        setWatchlist(prev=>prev.map(movie=>movie.imdbID===film.imdbID?{...movie,watched:!movie.watched}:movie))
         
     }
 
