@@ -1,0 +1,30 @@
+.home {
+    min-height: calc(100vh - 60px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.hero {
+    text-align: center;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.hero h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 5rem;
+    line-height: 0.95;
+    letter-spacing: 3px;
+    color: #e8e8e8;
+}
+
+.hero p {
+    color: #666;
+    font-size: 1rem;
+    line-height: 1.6;
+}

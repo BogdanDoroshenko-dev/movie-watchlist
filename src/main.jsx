@@ -8,7 +8,7 @@ createRoot(document.getElementById('root')).render(
     <WatchlistProvider>
       <StrictMode>
          <App />
-      </StrictMode>,
+      </StrictMode>
     </WatchlistProvider>
 )
   

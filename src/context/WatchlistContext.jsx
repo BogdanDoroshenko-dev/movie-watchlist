@@ -1,11 +1,19 @@
 
-import { useState,useContext,createContext } from "react";
+import { useState,useEffect, useContext,createContext } from "react";
 
 const WatchlistContext=createContext();
 
 export function WatchlistProvider({children}){
-const [watchlist, setWatchlist]=useState([])
+const [watchlist, setWatchlist]=useState(()=>{
+    const saved=localStorage.getItem('watchlist');
+    return saved?JSON.parse(saved):[]
+})
 
+useEffect(()=>{
+localStorage.setItem('watchlist',JSON.stringify(watchlist))    
+},
+
+[watchlist])
     const addToWatchlist=(film)=>{
         setWatchlist(prev=>[...prev,film])
     }
